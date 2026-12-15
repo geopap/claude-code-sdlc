@@ -8,6 +8,8 @@ Part of a five-stage product and AI life cycle: [Product Strategy Cockpit](https
 
 ## The pipeline
 
+![Claude Code SDLC v2 pipeline: issue, plan, build, review and verify by AI agents, required CI and CODEOWNERS gates, and a person merges](docs/pipeline.svg)
+
 ```
  GitHub issue
      │  /sdlc:plan      spec · acceptance criteria · risk tier · PR-sized slices
